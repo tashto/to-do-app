@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch JavaScript File",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            // This runs the JavaScript file currently open in the editor.
+            "program": "${file}"
+        }
+    ]
+}

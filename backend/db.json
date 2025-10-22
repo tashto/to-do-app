@@ -1,0 +1,14 @@
+{
+  "todos": [
+    {
+      "id": "07b1",
+      "text": "work",
+      "completed": true
+    },
+    {
+      "id": "6ad4",
+      "text": "gym",
+      "completed": false
+    }
+  ]
+}
